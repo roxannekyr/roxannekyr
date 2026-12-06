@@ -15,7 +15,7 @@
 -->
 
 - <b>Business Intelligence with Power BI & Tableau</b>
-  - [Executive Sales & Returns PBI Dashboard](https://github.com/roxannekyr/sales-pbi-dashboard/tree/main)
+  - [Sales Performance Power BI Dashboard](https://github.com/roxannekyr/sales-pbi-dashboard/tree/main)
   - [Executive Customer Churn Satisfaction PBI Dashboard](https://github.com/roxannekyr/Executive-Customer-Churn-Satisfaction-Dashboard/blob/main/README.md)
   - [Executive Sales & Customers Tableau Dashboard](https://github.com/roxannekyr/sales-and-customers-dashboard)
 
