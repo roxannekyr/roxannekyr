@@ -8,7 +8,7 @@
 
   - [Aviation Data Lake with Azure Data Factory and Medallion Architecture](https://github.com/roxannekyr/azure-data-lake-end-to-end-medallion-aviation-pipeline)
   - [Data Warehouse & Analytics Engineering Project with Medallion Architecture and SQL Server](https://github.com/roxannekyr/sql-data-warehouse-project/blob/main/README.md)
-  - [Pagila E2E cdc-based Analytics Pipeline on Google Cloud](https://github.com/roxannekyr/pagila-analytics-pipeline)
+  - [Real-Time Rental Revenue Analytics: CDC from PostgreSQL to BigQuery](https://github.com/roxannekyr/rental-analytics-postgres-cdc-bigquery)
 
 <!--
   - [Data Lakehouse & Analytics Engineering Project with Medallion Architecture in Databricks](https://github.com/roxannekyr/databricks-lakehouse-medallion)
