@@ -14,7 +14,7 @@
   - [Data Lakehouse & Analytics Engineering Project with Medallion Architecture in Databricks](https://github.com/roxannekyr/databricks-lakehouse-medallion)
 -->
 
-- <b>Business Intelligence with Power BI & Tableau</b>
+- <b>BI with Power BI & Tableau</b>
   - [Executive Sales Performance PBI Dashboard](https://github.com/roxannekyr/sales-pbi-dashboard/tree/main)
   - [Executive Customer Churn Satisfaction PBI Dashboard](https://github.com/roxannekyr/Executive-Customer-Churn-Satisfaction-Dashboard/blob/main/README.md)
   - [Executive Sales & Customers Tableau Dashboard](https://github.com/roxannekyr/sales-and-customers-dashboard)
