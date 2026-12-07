@@ -4,7 +4,7 @@
 
 <h2>Data, BI & AI Projects</h2>
 
-- <b>Data Engineering & Data Analysis</b>
+- <b>Data Engineering</b>
 
   - [Aviation Data Lake with Azure Data Factory and Medallion Architecture](https://github.com/roxannekyr/azure-data-lake-end-to-end-medallion-aviation-pipeline)
   - [Real-Time Rental Revenue Analytics: CDC from PostgreSQL to BigQuery](https://github.com/roxannekyr/rental-analytics-postgres-cdc-bigquery)
